@@ -1,0 +1,307 @@
+[
+ {
+  "es": "Director de juego (GM)",
+  "en": "Game Master",
+  "def": "Persona que dirige la partida: narra el mundo, interpreta a los adversarios y aplica las reglas."
+ },
+ {
+  "es": "personaje jugador (PC)",
+  "en": "Player Character",
+  "def": "Personaje que lleva cada jugador."
+ },
+ {
+  "es": "personaje no jugador (NPC)",
+  "en": "Non-Player Character",
+  "def": "Personaje del mundo que interpreta el GM."
+ },
+ {
+  "es": "Dados de Dualidad",
+  "en": "Duality Dice",
+  "def": "Los dos dados de 12 caras (d12) que se tiran para casi todo: uno de Esperanza y otro de Miedo."
+ },
+ {
+  "es": "dado de Esperanza / dado de Miedo",
+  "en": "Hope Die / Fear Die",
+  "def": "Cada uno de los dos Dados de Dualidad; el que sale más alto decide si la tirada es con Esperanza o con Miedo."
+ },
+ {
+  "es": "Esperanza",
+  "en": "Hope",
+  "def": "Moneda de juego del jugador: se empieza con 2, el máximo es 6 y se gasta en Experiencias, ayudas y habilidades."
+ },
+ {
+  "es": "Miedo",
+  "en": "Fear",
+  "def": "Moneda de juego del GM que se gana cuando un jugador tira con Miedo."
+ },
+ {
+  "es": "Estrés",
+  "en": "Stress",
+  "def": "Medida de la presión mental que aguantas; todas las clases empiezan con 6 casillas."
+ },
+ {
+  "es": "Puntos de golpe (HP)",
+  "en": "Hit Points",
+  "def": "Medida de cuánto daño físico o mágico aguantas; cada clase empieza con una cantidad distinta."
+ },
+ {
+  "es": "marcar / despejar",
+  "en": "mark / clear",
+  "def": "Marcar es gastar una casilla (de HP, Estrés, armadura…); despejar es recuperarla."
+ },
+ {
+  "es": "Evasión",
+  "en": "Evasion",
+  "def": "Número que un adversario debe igualar o superar para acertarte."
+ },
+ {
+  "es": "Puntuación de armadura",
+  "en": "Armor Score",
+  "def": "Valor base de tu armadura más bonos permanentes; es también tu número de casillas de armadura."
+ },
+ {
+  "es": "casillas de armadura",
+  "en": "Armor Slots",
+  "def": "Escudos que marcas (uno por ataque) para reducir un umbral la gravedad del daño."
+ },
+ {
+  "es": "Umbrales de daño",
+  "en": "Damage Thresholds",
+  "def": "Valores (más tu nivel) que indican cuándo un daño pasa de Menor a Mayor y a Grave."
+ },
+ {
+  "es": "daño Menor / Mayor / Grave",
+  "en": "Minor / Major / Severe",
+  "def": "Los tres niveles de gravedad del daño; cada uno hace marcar 1, 2 o 3 HP."
+ },
+ {
+  "es": "Atributo",
+  "en": "Trait",
+  "def": "Cada uno de los seis valores del personaje (Agilidad, Fuerza, Finura, Instinto, Presencia, Conocimiento); su modificador se suma a las tiradas."
+ },
+ {
+  "es": "modificador de atributo",
+  "en": "trait modifier",
+  "def": "Valor asociado a un atributo; al empezar se reparten +2, +1, +1, 0, 0 y −1."
+ },
+ {
+  "es": "Rasgo",
+  "en": "Feature",
+  "def": "Capacidad o regla especial escrita en una carta o hoja (de clase, de Esperanza, de ascendencia, de comunidad, de subclase, de arma, etc.)."
+ },
+ {
+  "es": "Experiencia",
+  "en": "Experience",
+  "def": "Palabra o frase con +2 que resume una habilidad del personaje; se gasta 1 de Esperanza para sumarla a una tirada."
+ },
+ {
+  "es": "Competencia",
+  "en": "Proficiency",
+  "def": "Número de dados de daño de tus ataques con arma; empieza en 1."
+ },
+ {
+  "es": "tirada de acción",
+  "en": "Action Roll",
+  "def": "Tirada de Dados de Dualidad más un modificador para intentar algo con riesgo."
+ },
+ {
+  "es": "Dominio",
+  "en": "Domain",
+  "def": "Tema de magia y habilidades; cada clase combina dos de los nueve dominios."
+ },
+ {
+  "es": "carta de dominio",
+  "en": "Domain Card",
+  "def": "Carta con una habilidad, hechizo o grimorio de un dominio; eliges dos de nivel 1 al crear el personaje."
+ },
+ {
+  "es": "Equipo activo",
+  "en": "Loadout",
+  "def": "Conjunto de cinco cartas de dominio activas."
+ },
+ {
+  "es": "Cámara",
+  "en": "Vault",
+  "def": "Lugar donde van las cartas de dominio inactivas."
+ },
+ {
+  "es": "Coste de recuperación",
+  "en": "Recall Cost",
+  "def": "Estrés que marcas para pasar al instante una carta de la Cámara al Equipo activo."
+ },
+ {
+  "es": "Ascendencia",
+  "en": "Ancestry",
+  "def": "Linaje del personaje; da dos rasgos propios."
+ },
+ {
+  "es": "Ascendencia mixta",
+  "en": "Mixed Ancestry",
+  "def": "Regla para combinar un rasgo de una ascendencia y uno de otra."
+ },
+ {
+  "es": "Comunidad",
+  "en": "Community",
+  "def": "Cultura o entorno en el que creció el personaje; da un rasgo."
+ },
+ {
+  "es": "Clase",
+  "en": "Class",
+  "def": "Arquetipo del personaje; define dominios, Evasión y HP iniciales y sus rasgos."
+ },
+ {
+  "es": "Subclase",
+  "en": "Subclass",
+  "def": "Especialización de la clase, con rasgos de Fundamento, Especialización y Maestría."
+ },
+ {
+  "es": "Fundamento / Especialización / Maestría",
+  "en": "Foundation / Specialization / Mastery",
+  "def": "Los tres rasgos escalonados de una subclase, que se consiguen al subir de nivel."
+ },
+ {
+  "es": "atributo de lanzamiento de conjuros",
+  "en": "Spellcast Trait",
+  "def": "Atributo que usa tu subclase en cada Tirada de lanzamiento de conjuros."
+ },
+ {
+  "es": "Tirada de lanzamiento de conjuros",
+  "en": "Spellcast Roll",
+  "def": "Tirada con el atributo de lanzamiento de conjuros para usar un hechizo o dar órdenes al compañero."
+ },
+ {
+  "es": "rasgo de Esperanza",
+  "en": "Hope Feature",
+  "def": "Acción especial de la clase que se activa gastando 3 de Esperanza."
+ },
+ {
+  "es": "Rango (de nivel)",
+  "en": "Tier",
+  "def": "Tramo de niveles: 1, 2–4, 5–7 y 8–10 corresponden a los Rangos 1, 2, 3 y 4."
+ },
+ {
+  "es": "Sesión cero",
+  "en": "Session Zero",
+  "def": "Primera sesión para crear personajes y acordar el tono de la campaña."
+ },
+ {
+  "es": "Líneas y Velos",
+  "en": "Lines and Veils",
+  "def": "Herramienta de seguridad para acordar qué temas se evitan o se tratan sin detalle."
+ },
+ {
+  "es": "Ayudar a un aliado",
+  "en": "Help an Ally",
+  "def": "Acción para dar a un aliado un dado de ventaja."
+ },
+ {
+  "es": "dado de ventaja",
+  "en": "advantage die",
+  "def": "Dado extra que se suma a una tirada al ayudar a un aliado."
+ },
+ {
+  "es": "Tirada en equipo",
+  "en": "Tag Team Roll",
+  "def": "Tirada conjunta entre dos PC que cuesta Esperanza."
+ },
+ {
+  "es": "Cuerpo a cuerpo / Muy cerca / Cerca / Lejos / Muy lejos",
+  "en": "Melee / Very Close / Close / Far / Very Far",
+  "def": "Los alcances del juego, de menor a mayor distancia."
+ },
+ {
+  "es": "Vulnerable",
+  "en": "Vulnerable",
+  "def": "Condición: el objetivo está más expuesto al daño."
+ },
+ {
+  "es": "Inmovilizado",
+  "en": "Restrained",
+  "def": "Condición: el objetivo no puede moverse."
+ },
+ {
+  "es": "Oculto",
+  "en": "Hidden",
+  "def": "Condición: el personaje no es visto por los adversarios."
+ },
+ {
+  "es": "Embozado",
+  "en": "Cloaked",
+  "def": "Versión mejorada de Oculto del Pícaro: sigue sin verte aunque un adversario se mueva a donde normalmente te vería."
+ },
+ {
+  "es": "Envenenado",
+  "en": "Poisoned",
+  "def": "Condición: el objetivo recibe 1d10 de daño físico directo cada vez que actúa."
+ },
+ {
+  "es": "Cargado",
+  "en": "Charged",
+  "def": "Estado del Hechicero Origen primigenio que potencia su siguiente ataque mágico."
+ },
+ {
+  "es": "Priorizar",
+  "en": "Prioritize",
+  "def": "Marcar a un adversario con Némesis para poder intercambiar tus dados de Esperanza y Miedo al atacarle."
+ },
+ {
+  "es": "Canalizar",
+  "en": "Channel",
+  "def": "Mantener un elemento activo con el Custodio de los Elementos."
+ },
+ {
+  "es": "Enfoque",
+  "en": "Focus",
+  "def": "Objetivo marcado por el Enfoque del Explorador (Ranger's Focus)."
+ },
+ {
+  "es": "Forma de bestia",
+  "en": "Beastform",
+  "def": "Transformación del Druida en un animal de su rango o inferior."
+ },
+ {
+  "es": "Dado de arenga",
+  "en": "Rally Die",
+  "def": "Dado que el Bardo reparte una vez por sesión para sumar a tiradas o despejar Estrés."
+ },
+ {
+  "es": "Dados de Oración",
+  "en": "Prayer Dice",
+  "def": "Dados d4 que el Serafín tira cada sesión para ayudar a aliados."
+ },
+ {
+  "es": "Dado de Imparable",
+  "en": "Unstoppable Die",
+  "def": "Dado del Guardián que sube con cada daño y se suma a sus tiradas de daño."
+ },
+ {
+  "es": "Dados de Matador",
+  "en": "Slayer Dice",
+  "def": "Reserva de d6 del Guerrero de la Llamada del Matador."
+ },
+ {
+  "es": "Compañero del Explorador",
+  "en": "Ranger Companion",
+  "def": "Hoja del animal compañero de la subclase Vinculado a las bestias."
+ },
+ {
+  "es": "Alta cuna / Del saber / Del orden / De las cumbres / Del mar / De la astucia / Del subsuelo / Del camino / De lo salvaje",
+  "en": "Highborne / Loreborne / Orderborne / Ridgeborne / Seaborne / Slyborne / Underborne / Wanderborne / Wildborne",
+  "def": "Las nueve comunidades."
+ },
+ {
+  "es": "dar sabor",
+  "en": "flavoring",
+  "def": "Describir un efecto de reglas a tu manera sin cambiar su efecto mecánico."
+ },
+ {
+  "es": "Orfebre de la palabra",
+  "en": "Wordsmith",
+  "def": "Subclase del Bardo basada en el ingenio verbal, las arengas y la poesía."
+ },
+ {
+  "es": "Custodio de los Elementos / Custodio de la Renovación",
+  "en": "Warden of the Elements / Warden of Renewal",
+  "def": "Subclases del Druida; «Custodio» evita confundirlas con la clase Guardián."
+ }
+]

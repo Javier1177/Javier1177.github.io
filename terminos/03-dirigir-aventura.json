@@ -1,0 +1,302 @@
+[
+ {
+  "es": "Director de juego (GM)",
+  "en": "Game Master",
+  "def": "Persona que narra el mundo, interpreta a adversarios y NPC y guía la historia de la partida."
+ },
+ {
+  "es": "personaje jugador (PC)",
+  "en": "Player Character",
+  "def": "Personaje que lleva cada jugador; son los protagonistas de la historia."
+ },
+ {
+  "es": "personaje no jugador (NPC)",
+  "en": "Non-Player Character",
+  "def": "Cualquier personaje del mundo que interpreta el GM."
+ },
+ {
+  "es": "Dados de Dualidad",
+  "en": "Duality Dice",
+  "def": "Los dos d12 (dado de Esperanza y dado de Miedo) que usan los jugadores en sus tiradas de acción."
+ },
+ {
+  "es": "Esperanza",
+  "en": "Hope",
+  "def": "Recurso de los PC que se gana al sacar Esperanza en los Dados de Dualidad."
+ },
+ {
+  "es": "Miedo",
+  "en": "Fear",
+  "def": "Recurso del GM: ganas 1 cada vez que un PC saca Miedo; máximo 12; se gasta en movimientos y rasgos."
+ },
+ {
+  "es": "Estrés",
+  "en": "Stress",
+  "def": "Recurso que los PC y adversarios marcan por esfuerzo o presión; con todas las casillas marcadas se es Vulnerable."
+ },
+ {
+  "es": "Puntos de golpe (HP)",
+  "en": "Hit Points",
+  "def": "Capacidad de aguante de un PC o adversario; al marcar el último, un PC hace un movimiento de muerte."
+ },
+ {
+  "es": "Evasión",
+  "en": "Evasion",
+  "def": "Número que debe igualar o superar la tirada de ataque de un adversario para golpear a un PC."
+ },
+ {
+  "es": "casillas de armadura",
+  "en": "Armor Slots",
+  "def": "Casillas que el PC marca para reducir el daño recibido."
+ },
+ {
+  "es": "Dificultad",
+  "en": "Difficulty",
+  "def": "Número que una tirada de acción debe igualar o superar; la escala va de 5 (muy fácil) a 30 (casi imposible)."
+ },
+ {
+  "es": "Ventaja / Desventaja",
+  "en": "Advantage / Disadvantage",
+  "def": "Tirar un dado extra y quedarse con el más alto (Ventaja) o con el más bajo (Desventaja)."
+ },
+ {
+  "es": "Tirada de acción",
+  "en": "Action Roll",
+  "def": "Tirada de un jugador para resolver lo que intenta su personaje cuando hay riesgo o incertidumbre."
+ },
+ {
+  "es": "Tirada de reacción",
+  "en": "Reaction Roll",
+  "def": "Tirada que se hace como respuesta a algo que ocurre (por ejemplo, esquivar un efecto) y se compara con una Dificultad."
+ },
+ {
+  "es": "Éxito crítico",
+  "en": "Critical Success",
+  "def": "El PC consigue lo que quiere y algo extra, gana 1 Esperanza y despeja 1 Estrés; en un adversario, sacar un 20 en el d20."
+ },
+ {
+  "es": "Éxito con Esperanza / con Miedo",
+  "en": "Success with Hope / Fear",
+  "def": "Éxito de la tirada cuando domina el dado de Esperanza (el PC gana Esperanza) o el de Miedo (el GM gana Miedo y hace un movimiento)."
+ },
+ {
+  "es": "Fallo con Esperanza / con Miedo",
+  "en": "Failure with Hope / Fear",
+  "def": "Fallo de la tirada; con Esperanza el PC gana Esperanza (consecuencia menor) y con Miedo el GM gana Miedo (consecuencia mayor)."
+ },
+ {
+  "es": "Movimiento (del GM)",
+  "en": "GM Move",
+  "def": "Cosa que hace el GM para cambiar la historia: complicar, ayudar, revelar información o dar el foco a un adversario."
+ },
+ {
+  "es": "movimiento suave / movimiento duro",
+  "en": "soft move / hard move",
+  "def": "Suave: da información y deja reaccionar a los PC; duro: ocurre sin que puedan intervenir."
+ },
+ {
+  "es": "movimiento de Miedo",
+  "en": "Fear move",
+  "def": "Movimiento especialmente fuerte que el GM improvisa o activa gastando Miedo para redefinir la escena."
+ },
+ {
+  "es": "rasgo de Miedo",
+  "en": "Fear Feature",
+  "def": "Rasgo de un adversario o entorno que se activa pagando Miedo."
+ },
+ {
+  "es": "Foco",
+  "en": "Spotlight",
+  "def": "Turno de protagonismo; dar el foco a un adversario le permite moverse hasta Cerca y actuar."
+ },
+ {
+  "es": "tirada de destino",
+  "en": "Fate Roll",
+  "def": "Tirada opcional de solo el dado de Esperanza o de Miedo para dejar al azar algo fuera del control de los PC."
+ },
+ {
+  "es": "Cuenta atrás",
+  "en": "Countdown",
+  "def": "Dado o casillas que bajan paso a paso hasta 0, momento en que ocurre un suceso o movimiento."
+ },
+ {
+  "es": "cuenta atrás estándar",
+  "en": "Standard Countdown",
+  "def": "La que baja 1 con cada tirada de acción de un jugador, sea cual sea el resultado."
+ },
+ {
+  "es": "cuenta atrás dinámica",
+  "en": "Dynamic Countdown",
+  "def": "La que baja según el resultado de las tiradas de los jugadores; puede ser de progreso o de consecuencia."
+ },
+ {
+  "es": "cuenta atrás de progreso / de consecuencia",
+  "en": "Progress / Consequence Countdown",
+  "def": "De progreso: los PC avanzan hacia algo deseado; de consecuencia: intentan evitar algo temido."
+ },
+ {
+  "es": "cuenta atrás de persecución",
+  "en": "Chase Countdown",
+  "def": "Pareja de cuentas atrás dinámicas, una para quien persigue y otra para quien huye."
+ },
+ {
+  "es": "cuenta atrás a largo plazo",
+  "en": "Long-Term Countdown",
+  "def": "Tablero de 4 a 12 pasos para sucesos que tardan varias sesiones; baja 1 en descanso corto y 2 en largo."
+ },
+ {
+  "es": "Bucle",
+  "en": "Loop",
+  "def": "Cuenta atrás que se reinicia a su valor inicial tras activarse."
+ },
+ {
+  "es": "Creciente / Decreciente",
+  "en": "Increasing / Decreasing",
+  "def": "Cuenta atrás cuyo valor inicial sube o baja 1 en cada vuelta."
+ },
+ {
+  "es": "valor inicial aleatorio",
+  "en": "Randomized Starting Value",
+  "def": "Cuenta atrás cuyo inicio se tira con un dado, como 1d6."
+ },
+ {
+  "es": "Tiempo muerto",
+  "en": "Downtime",
+  "def": "Periodo de descanso (corto o largo) en que los PC se recuperan, trabajan en proyectos y el GM gana Miedo."
+ },
+ {
+  "es": "descanso corto / largo",
+  "en": "Short / Long Rest",
+  "def": "Pausas en que los PC recuperan recursos; el GM gana Miedo y avanza cuentas atrás de largo plazo."
+ },
+ {
+  "es": "Trabajar en un proyecto",
+  "en": "Work on a Project",
+  "def": "Movimiento de tiempo muerto de los PC que se mide con una cuenta atrás de progreso."
+ },
+ {
+  "es": "Atributo",
+  "en": "Trait",
+  "def": "Cada uno de los seis valores de un personaje (Agilidad, Fuerza, Finura, Instinto, Presencia y Conocimiento) que se suman a las tiradas."
+ },
+ {
+  "es": "Rasgo",
+  "en": "Feature",
+  "def": "Capacidad con reglas propias de una clase, ascendencia, comunidad, subclase, arma, carta, adversario o entorno."
+ },
+ {
+  "es": "Experiencia",
+  "en": "Experience",
+  "def": "Frase de trasfondo del PC (o de un adversario) que da un bonificador cuando aplica a la situación."
+ },
+ {
+  "es": "Bloque de estadísticas",
+  "en": "Stat block",
+  "def": "Ficha con los números y rasgos de un adversario o entorno."
+ },
+ {
+  "es": "modificador de ataque",
+  "en": "Attack Modifier",
+  "def": "Valor del bloque de estadísticas que se suma a la tirada de ataque de un adversario."
+ },
+ {
+  "es": "Rasgo de Esperanza de clase",
+  "en": "Class Hope Feature",
+  "def": "Rasgo propio de cada clase que cuesta 3 Esperanza."
+ },
+ {
+  "es": "Adversario / Entorno",
+  "en": "Adversary / Environment",
+  "def": "Oposición controlada por el GM: criaturas y personajes hostiles, o lugares con reglas propias."
+ },
+ {
+  "es": "Rango (de nivel)",
+  "en": "Tier",
+  "def": "Tramo de niveles de los personajes; el equipo y los adversarios se organizan por rango."
+ },
+ {
+  "es": "Puñado / Bolsa / Cofre (de oro)",
+  "en": "Handful / Bag / Chest",
+  "def": "Unidades de oro de menor a mayor cantidad."
+ },
+ {
+  "es": "Botín",
+  "en": "Loot",
+  "def": "Objetos y consumibles que los PC obtienen como recompensa; no tienen precio fijo."
+ },
+ {
+  "es": "Alcance: Cuerpo a cuerpo, Muy cerca, Cerca, Lejos, Muy lejos",
+  "en": "Melee, Very Close, Close, Far, Very Far",
+  "def": "Bandas de distancia usadas para posicionarse, perseguir y calcular daño por caída."
+ },
+ {
+  "es": "Inmovilizado / Vulnerable",
+  "en": "Restrained / Vulnerable",
+  "def": "Condiciones: Inmovilizado impide moverse; Vulnerable se sufre con todas las casillas de Estrés marcadas."
+ },
+ {
+  "es": "Movimiento de muerte: Llamarada de gloria, Evitar la muerte, Arriesgarlo todo",
+  "en": "Death Move: Blaze of Glory, Avoid Death, Risk It All",
+  "def": "Opciones del PC al marcar su último Punto de golpe: morir con una última acción, sobrevivir con coste o jugárselo a una tirada."
+ },
+ {
+  "es": "Cicatriz",
+  "en": "Scar",
+  "def": "Marca permanente que puede recibir un PC al Evitar la muerte; implica tachar una casilla de Esperanza."
+ },
+ {
+  "es": "Sesión cero",
+  "en": "Session Zero",
+  "def": "Primera reunión del grupo para acordar el tipo de campaña, el tono, el contenido y crear mundo y personajes."
+ },
+ {
+  "es": "Herramientas de seguridad",
+  "en": "Safety Tools",
+  "def": "Métodos (como Líneas y Velos o la Carta X) para evitar contenido dañino y comunicarse durante la partida."
+ },
+ {
+  "es": "Método CATS",
+  "en": "CATS Method",
+  "def": "Marco de sesión cero con cuatro elementos: Concepto, Finalidad, Tono y Temas (Concept, Aim, Tone, Subject)."
+ },
+ {
+  "es": "Líneas y Velos",
+  "en": "Lines and Veils",
+  "def": "Líneas: temas que no deben aparecer; Velos: temas que existen pero no se muestran en escena."
+ },
+ {
+  "es": "Carta X",
+  "en": "X-Card",
+  "def": "Señal con la que cualquier jugador, incluido el GM, pide retirar contenido y rebobinar la escena."
+ },
+ {
+  "es": "momento clave",
+  "en": "Beat",
+  "def": "Momento que cambia el rumbo de la narración; sirve para preparar sesiones sin guionizar."
+ },
+ {
+  "es": "Cambio de fase",
+  "en": "Phase Change",
+  "def": "Rasgo o recurso por el que un adversario cambia de forma o comportamiento a mitad de combate."
+ },
+ {
+  "es": "arco argumental",
+  "en": "Story Arc",
+  "def": "Serie de 3 a 5 sesiones conectadas, estructurada en tres actos: Colisión, Complicaciones y Clímax."
+ },
+ {
+  "es": "Trama A / B / C",
+  "en": "A-Plot / B-Plot / C-Plot",
+  "def": "Hilos de historia por prioridad: la principal, la que la desvía y la que siembra futuros hilos."
+ },
+ {
+  "es": "Marco de campaña",
+  "en": "Campaign Frame",
+  "def": "Estructura inicial de campaña con ambientación y gancho, descrita en el capítulo 5."
+ },
+ {
+  "es": "Partida única",
+  "en": "One-Shot",
+  "def": "Aventura corta de una o dos sesiones que se construye rellenando huecos de un texto guía."
+ }
+]
