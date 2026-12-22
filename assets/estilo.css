@@ -259,8 +259,20 @@ dl.terminos dd { margin: 2px 0 0 0; padding-left: 14px; border-left: 3px solid v
 
 /* ---- glosario ---- */
 .filtro { width: 100%; max-width: 440px; height: 42px; padding: 0 14px; margin: 6px 0 14px; border: 1px solid var(--line); border-radius: 9px; background: var(--panel); color: var(--ink); font: inherit; }
-td.es { font-weight: 650; white-space: nowrap; }
-td.en { color: var(--ink-soft); white-space: nowrap; }
+#tabla-glosario { table-layout: fixed; }
+#tabla-glosario col.c1 { width: 25%; }
+#tabla-glosario col.c2 { width: 25%; }
+#tabla-glosario th { white-space: normal; }
+td.es { font-weight: 650; overflow-wrap: anywhere; }
+td.en { color: var(--ink-soft); overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+  #tabla-glosario, #tabla-glosario tbody, #tabla-glosario tr, #tabla-glosario td { display: block; width: 100%; }
+  #tabla-glosario colgroup, #tabla-glosario thead { display: none; }
+  #tabla-glosario tr { padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  #tabla-glosario tbody tr:last-child { border-bottom: 0; }
+  #tabla-glosario td, #tabla-glosario tbody tr:nth-child(even) td { padding: 1px 0; border: 0; background: none; }
+  #tabla-glosario td.en::before { content: "Original: "; font-size: 12.5px; text-transform: uppercase; letter-spacing: .05em; }
+}
 
 /* ---- móvil ---- */
 @media (max-width: 900px) {
